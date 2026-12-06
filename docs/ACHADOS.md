@@ -1,32 +1,32 @@
 # Achados
 
-Gerado por `uv run raiox analyze` a partir dos dados de 2026-11-18. Período das compras: 11/2024 a 10/2026. Valores em R$ de out/2026 (IPCA).
+Gerado por `uv run raiox analyze` a partir dos dados de 2026-12-06. Período das compras: 12/2024 a 11/2026. Valores em R$ de out/2026 (IPCA).
 
 Robustez: **forte** = passa em todas as regras da seção 8 (só estes vão para post); **moderado** = indício que merece investigação, com ressalva; **fraco** = não publicar.
 
 | # | Robustez | Achado | n | Período |
 |---:|---|---|---|---|
-| 1 | forte | Parafuso cortical de bloqueio 3,5 mm (titânio): mesmo código CATMAT, preços 11,0× diferentes (P90/P10) | 118 compras, 46 órgãos | 11/2024 a 10/2026 |
+| 1 | forte | Parafuso cortical de bloqueio 3,5 mm (titânio): mesmo código CATMAT, preços 10,5× diferentes (P90/P10) | 117 compras, 45 órgãos | 12/2024 a 11/2026 |
 | 2 | forte | Marca-passos: exportação cobre 0,1% da importação | registro censitário do comércio exterior (sem amostragem) | 2025 |
-| 3 | forte | Marca-passos: 100% dos registros só com fabricante estrangeiro | 51 registros vigentes | registros vigentes em 2026-11-18 |
-| 4 | forte | Marca-passo bicameral (dupla câmara): 3 fornecedores = 84% do valor | 31 registros-compra, 5 fornecedores | 11/2024 a 10/2026 |
+| 3 | forte | Marca-passos: 100% dos registros só com fabricante estrangeiro | 51 registros vigentes | registros vigentes em 2026-12-06 |
+| 4 | forte | Marca-passo bicameral (dupla câmara): 3 fornecedores = 84% do valor | 31 registros-compra, 5 fornecedores | 12/2024 a 11/2026 |
 | 5 | forte | NCM 90213911: 76% do valor importado veio de um só país (Estados Unidos) | registro censitário do comércio exterior | 2025 |
 | 6 | forte | Tabela SUS, endoprótese de aorta (SIGTAP 07.02.04.030-4): valor real caiu 47% desde 01/2015 | tabela oficial (sem amostragem) | 01/2015 a 11/2026 |
-| 7 | forte | Prótese de joelho — componente patelar, 3 pinos: preço praticado = 2,0× a Tabela SUS | 48 compras, 34 órgãos | 11/2024 a 10/2026; SIGTAP 11/2026 |
-| 8 | forte | Placa bloqueada LCP p/ calcâneo (titânio): mesmo código CATMAT, preços 13,4× diferentes (P90/P10) | 77 compras, 50 órgãos | 11/2024 a 10/2026 |
+| 7 | forte | Prótese de joelho — componente patelar, 3 pinos: preço praticado = 2,0× a Tabela SUS | 47 compras, 33 órgãos | 12/2024 a 11/2026; SIGTAP 11/2026 |
+| 8 | forte | Placa bloqueada LCP p/ calcâneo (titânio): mesmo código CATMAT, preços 13,2× diferentes (P90/P10) | 75 compras, 47 órgãos | 12/2024 a 11/2026 |
 | 9 | forte | Stents: exportação cobre 3% da importação | registro censitário do comércio exterior (sem amostragem) | 2025 |
-| 10 | forte | Cateteres: 99% dos registros só com fabricante estrangeiro | 102 registros vigentes | registros vigentes em 2026-11-18 |
+| 10 | forte | Cateteres: 99% dos registros só com fabricante estrangeiro | 102 registros vigentes | registros vigentes em 2026-12-06 |
 
 ## Evidência de cada achado
 
-### 1. Parafuso cortical de bloqueio 3,5 mm (titânio): mesmo código CATMAT, preços 11,0× diferentes (P90/P10)
+### 1. Parafuso cortical de bloqueio 3,5 mm (titânio): mesmo código CATMAT, preços 10,5× diferentes (P90/P10)
 
-> Sob o mesmo código CATMAT 436621 (Parafuso cortical de bloqueio 3,5 mm (titânio)), os 10% mais caros pagaram ao menos R$ 1.107,02 por unidade e os 10% mais baratos até R$ 100,55: 11,0× de dispersão. O código abriga marcas e especificações diferentes, o que limita a comparação direta de preços. Base: 118 compras de 46 órgãos, 11/2024 a 10/2026, R$ de out/2026, sem outliers.
+> Sob o mesmo código CATMAT 436621 (Parafuso cortical de bloqueio 3,5 mm (titânio)), os 10% mais caros pagaram ao menos R$ 1.052,25 por unidade e os 10% mais baratos até R$ 99,85: 10,5× de dispersão. O código abriga marcas e especificações diferentes, o que limita a comparação direta de preços. Base: 117 compras de 45 órgãos, 12/2024 a 11/2026, R$ de out/2026, sem outliers.
 
-- **Tipo:** dispersao_nacional · **Robustez:** forte (estatística descritiva com 118 compras (forte exige ≥ 30))
-- **Base (n):** 118 compras, 46 órgãos · **Período:** 11/2024 a 10/2026 · **Unidade:** R$ por unidade
+- **Tipo:** dispersao_nacional · **Robustez:** forte (estatística descritiva com 117 compras (forte exige ≥ 30))
+- **Base (n):** 117 compras, 45 órgãos · **Período:** 12/2024 a 11/2026 · **Unidade:** R$ por unidade
 - **Fonte:** Compras.gov.br (API de Dados Abertos, pesquisa de preços)
-- **Números:** `p10` = 100.5528; `p90` = 1107.0188; `mediana` = 298.0999; `p90_p10` = 11.0093; `n_compras` = 118; `n_orgaos` = 46; `item_heterogeneo` = True
+- **Números:** `p10` = 99.854; `p90` = 1052.2519; `mediana` = 287.6949; `p90_p10` = 10.5379; `n_compras` = 117; `n_orgaos` = 45; `item_heterogeneo` = True
 
 ### 2. Marca-passos: exportação cobre 0,1% da importação
 
@@ -39,19 +39,19 @@ Robustez: **forte** = passa em todas as regras da seção 8 (só estes vão para
 
 ### 3. Marca-passos: 100% dos registros só com fabricante estrangeiro
 
-> Marca-passos: 100% dos 51 registros vigentes na ANVISA têm apenas fabricante(s) estrangeiro(s). Principais países fabricantes: ESTADOS UNIDOS DA AMÉRICA (67%), ALEMANHA (24%), ÍNDIA (6%), ITÁLIA (4%). Registro não mede volume vendido: é um indicador de dependência tecnológica (dados de 2026-11-18).
+> Marca-passos: 100% dos 51 registros vigentes na ANVISA têm apenas fabricante(s) estrangeiro(s). Principais países fabricantes: ESTADOS UNIDOS DA AMÉRICA (67%), ALEMANHA (24%), ÍNDIA (6%), ITÁLIA (4%). Registro não mede volume vendido: é um indicador de dependência tecnológica (dados de 2026-12-06).
 
 - **Tipo:** registros_anvisa · **Robustez:** forte (base censitária de registros; é proxy, não mede volume)
-- **Base (n):** 51 registros vigentes · **Período:** registros vigentes em 2026-11-18 · **Unidade:** % dos registros
+- **Base (n):** 51 registros vigentes · **Período:** registros vigentes em 2026-12-06 · **Unidade:** % dos registros
 - **Fonte:** ANVISA (dados abertos, produtos para saúde)
 - **Números:** `registros_vigentes` = 51; `share_so_estrangeiro` = 1.0; `share_com_fabricante_nacional` = 0.0
 
 ### 4. Marca-passo bicameral (dupla câmara): 3 fornecedores = 84% do valor
 
-> Os 3 maiores fornecedores responderam por 84% do valor comprado de Marca-passo bicameral (dupla câmara) (5 fornecedores no total; HHI 3.702), de 11/2024 a 10/2026. Concentração alta não indica irregularidade: pode refletir poucos fabricantes com registro no país.
+> Os 3 maiores fornecedores responderam por 84% do valor comprado de Marca-passo bicameral (dupla câmara) (5 fornecedores no total; HHI 3.702), de 12/2024 a 11/2026. Concentração alta não indica irregularidade: pode refletir poucos fabricantes com registro no país.
 
 - **Tipo:** concentracao_fornecedores · **Robustez:** forte (base de 31 compras (forte exige ≥ 30))
-- **Base (n):** 31 registros-compra, 5 fornecedores · **Período:** 11/2024 a 10/2026 · **Unidade:** % do valor em R$
+- **Base (n):** 31 registros-compra, 5 fornecedores · **Período:** 12/2024 a 11/2026 · **Unidade:** % do valor em R$
 - **Fonte:** Compras.gov.br (API de Dados Abertos, pesquisa de preços)
 - **Números:** `cr3` = 0.84; `hhi` = 3701.9828; `n_fornecedores` = 5
 
@@ -75,21 +75,21 @@ Robustez: **forte** = passa em todas as regras da seção 8 (só estes vão para
 
 ### 7. Prótese de joelho — componente patelar, 3 pinos: preço praticado = 2,0× a Tabela SUS
 
-> Prótese de joelho — componente patelar, 3 pinos (CATMAT 434822): mediana de R$ 681,81 por unidade nas compras públicas (48 compras de 34 órgãos, 11/2024 a 10/2026, R$ de out/2026), contra R$ 345,46 na Tabela SUS (SIGTAP 07.02.03.024-4, competência 11/2026): o preço praticado é 2,0× o valor de tabela (IC 95%: 1,5× a 2,2×). O valor de tabela mudou durante o período (era R$ 148,57 na competência 01/2024). O SIGTAP é o valor que o SUS reembolsa ao prestador, não o preço de compra: preço acima da tabela indica defasagem do valor de tabela, não conduta de quem compra.
+> Prótese de joelho — componente patelar, 3 pinos (CATMAT 434822): mediana de R$ 681,81 por unidade nas compras públicas (47 compras de 33 órgãos, 12/2024 a 11/2026, R$ de out/2026), contra R$ 345,46 na Tabela SUS (SIGTAP 07.02.03.024-4, competência 11/2026): o preço praticado é 2,0× o valor de tabela (IC 95%: 1,5× a 2,2×). O valor de tabela mudou durante o período (era R$ 148,57 na competência 01/2024). O SIGTAP é o valor que o SUS reembolsa ao prestador, não o preço de compra: preço acima da tabela indica defasagem do valor de tabela, não conduta de quem compra.
 
-- **Tipo:** ponte_sigtap · **Robustez:** forte (48 compras; IC 95% da razão 1,54–2,21 (forte exige ≥ 30 compras e IC fora de ±10%))
-- **Base (n):** 48 compras, 34 órgãos · **Período:** 11/2024 a 10/2026; SIGTAP 11/2026 · **Unidade:** R$ por unidade
+- **Tipo:** ponte_sigtap · **Robustez:** forte (47 compras; IC 95% da razão 1,53–2,20 (forte exige ≥ 30 compras e IC fora de ±10%))
+- **Base (n):** 47 compras, 33 órgãos · **Período:** 12/2024 a 11/2026; SIGTAP 11/2026 · **Unidade:** R$ por unidade
 - **Fonte:** Compras.gov.br (API de Dados Abertos, pesquisa de preços); SIGTAP/DATASUS (Tabela Unificada do SUS); IPCA/BCB
-- **Números:** `codigo_sigtap` = 0702030244; `valor_sigtap` = 345.46; `mediana_preco` = 681.806; `razao` = 1.9736; `ic_inf` = 1.5361; `ic_sup` = 2.209; `n_compras` = 48; `n_orgaos` = 34; `mapa_validado` = True
+- **Números:** `codigo_sigtap` = 0702030244; `valor_sigtap` = 345.46; `mediana_preco` = 681.806; `razao` = 1.9736; `ic_inf` = 1.5293; `ic_sup` = 2.1992; `n_compras` = 47; `n_orgaos` = 33; `mapa_validado` = True
 
-### 8. Placa bloqueada LCP p/ calcâneo (titânio): mesmo código CATMAT, preços 13,4× diferentes (P90/P10)
+### 8. Placa bloqueada LCP p/ calcâneo (titânio): mesmo código CATMAT, preços 13,2× diferentes (P90/P10)
 
-> Sob o mesmo código CATMAT 440305 (Placa bloqueada LCP p/ calcâneo (titânio)), os 10% mais caros pagaram ao menos R$ 3.910,24 por unidade e os 10% mais baratos até R$ 292,11: 13,4× de dispersão. O código abriga marcas e especificações diferentes, o que limita a comparação direta de preços. Base: 77 compras de 50 órgãos, 11/2024 a 10/2026, R$ de out/2026, sem outliers.
+> Sob o mesmo código CATMAT 440305 (Placa bloqueada LCP p/ calcâneo (titânio)), os 10% mais caros pagaram ao menos R$ 3.854,80 por unidade e os 10% mais baratos até R$ 292,11: 13,2× de dispersão. O código abriga marcas e especificações diferentes, o que limita a comparação direta de preços. Base: 75 compras de 47 órgãos, 12/2024 a 11/2026, R$ de out/2026, sem outliers.
 
-- **Tipo:** dispersao_nacional · **Robustez:** forte (estatística descritiva com 77 compras (forte exige ≥ 30))
-- **Base (n):** 77 compras, 50 órgãos · **Período:** 11/2024 a 10/2026 · **Unidade:** R$ por unidade
+- **Tipo:** dispersao_nacional · **Robustez:** forte (estatística descritiva com 75 compras (forte exige ≥ 30))
+- **Base (n):** 75 compras, 47 órgãos · **Período:** 12/2024 a 11/2026 · **Unidade:** R$ por unidade
 - **Fonte:** Compras.gov.br (API de Dados Abertos, pesquisa de preços)
-- **Números:** `p10` = 292.1111; `p90` = 3910.2427; `mediana` = 1203.9835; `p90_p10` = 13.3862; `n_compras` = 77; `n_orgaos` = 50; `item_heterogeneo` = True
+- **Números:** `p10` = 292.1111; `p90` = 3854.7995; `mediana` = 1116.5179; `p90_p10` = 13.1963; `n_compras` = 75; `n_orgaos` = 47; `item_heterogeneo` = True
 
 ### 9. Stents: exportação cobre 3% da importação
 
@@ -102,10 +102,10 @@ Robustez: **forte** = passa em todas as regras da seção 8 (só estes vão para
 
 ### 10. Cateteres: 99% dos registros só com fabricante estrangeiro
 
-> Cateteres: 99% dos 102 registros vigentes na ANVISA têm apenas fabricante(s) estrangeiro(s). Principais países fabricantes: CHINA, REPÚBLICA POPULAR (35%), ESTADOS UNIDOS DA AMÉRICA (19%), ÍNDIA (9%), HOLANDA (PAÍSES BAIXOS) (7%). Registro não mede volume vendido: é um indicador de dependência tecnológica (dados de 2026-11-18).
+> Cateteres: 99% dos 102 registros vigentes na ANVISA têm apenas fabricante(s) estrangeiro(s). Principais países fabricantes: CHINA, REPÚBLICA POPULAR (35%), ESTADOS UNIDOS DA AMÉRICA (19%), ÍNDIA (9%), HOLANDA (PAÍSES BAIXOS) (7%). Registro não mede volume vendido: é um indicador de dependência tecnológica (dados de 2026-12-06).
 
 - **Tipo:** registros_anvisa · **Robustez:** forte (base censitária de registros; é proxy, não mede volume)
-- **Base (n):** 102 registros vigentes · **Período:** registros vigentes em 2026-11-18 · **Unidade:** % dos registros
+- **Base (n):** 102 registros vigentes · **Período:** registros vigentes em 2026-12-06 · **Unidade:** % dos registros
 - **Fonte:** ANVISA (dados abertos, produtos para saúde)
 - **Números:** `registros_vigentes` = 102; `share_so_estrangeiro` = 0.9902; `share_com_fabricante_nacional` = 0.0098
 
