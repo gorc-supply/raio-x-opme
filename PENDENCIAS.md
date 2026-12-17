@@ -14,7 +14,7 @@
 
 ### Como rodar
 ```bash
-git clone https://github.com/gorcxpg-opme/raio-x-opme.git
+git clone https://github.com/gorc-supply/raio-x-opme.git
 cd raio-x-opme
 uv sync
 uv run raiox all                   # ou: uv run raiox all --offline (só fixtures, sem internet)
@@ -25,9 +25,9 @@ Testes e qualidade: `uv run python -m pytest` · `uv run ruff check .` · `uv ru
 ### Pendências
 | # | Prioridade (bloqueante / importante / opcional) | Fase | O que aconteceu | O que já foi feito | O que o Gabriel precisa fazer |
 |---|---|---|---|---|---|
-| 1 | importante | 0, 9 | O repositório ainda não existe no GitHub. | Usuário definido: `gorcxpg-opme`. URL `https://github.com/gorcxpg-opme/raio-x-opme` em `config/settings.yaml` e no `README.md`; carrossel regenerado com o link. | Criar o repositório público `gorcxpg-opme/raio-x-opme`, adicionar o remote e fazer o `git push`. |
-| 2 | importante | 6, 9 | O painel ainda não está publicado. Posts, gráficos e carrossel citam `https://raio-x-opme.streamlit.app`. | Instruções de deploy no README; `requirements.txt` gerado do `uv.lock` e conferido pelo CI. | Publicar no Streamlit Community Cloud (`app/Home.py`, Python 3.12). Se o subdomínio não estiver livre, ajustar `project.dashboard_url` e os posts, depois rodar `uv run raiox charts`. |
-| 3 | importante | 8 | Os workflows nunca rodaram no GitHub; só foram validados localmente (YAML, actionlint e passos do CI). | `ci.yml` faz lint, checa formato e requirements, roda os testes offline e exige cobertura ≥ 70%. `refresh.yml` roda todo dia 6 e sob demanda, preserva a gold se uma fonte falhar e só faz commit se algo mudou. | Depois do push, acompanhar o 1º run do CI. Em *Settings → Actions → General → Workflow permissions*, marcar *Read and write* para o refresh poder fazer commit. Disparar o refresh uma vez à mão. |
+| 1 | ~~importante~~ resolvida | 0, 9 | ~~O repositório ainda não existe no GitHub.~~ | Repositório público em `https://github.com/gorc-supply/raio-x-opme` (o usuário mudou de `gorcxpg-opme` para `gorc-supply`); `config/settings.yaml` e READMEs apontam para ele (manutenção de 14/12/2026). | Nada. |
+| 2 | ~~importante~~ resolvida | 6, 9 | ~~O painel ainda não está publicado.~~ | Painel no ar em `https://raio-x-opme.streamlit.app/`, acordado pelo workflow "Monitor dos sites" do portfólio (verde em 14/12/2026). | Nada. |
+| 3 | ~~importante~~ resolvida | 8 | ~~Os workflows nunca rodaram no GitHub.~~ | CI verde no GitHub (último em 25/11/2026) e atualização mensal rodando sozinha com commit (`refresh.yml`, 06/12/2026), o que confirma a permissão de escrita do `GITHUB_TOKEN`. | Nada. |
 | 4 | importante | 5 | Nenhuma diferença de preço entre UFs passou como "forte": 7 indícios moderados, 12 fracos e 6 itens sem amostra. Os maiores contrastes aparecem em itens cujo código CATMAT mistura marcas (P90/P10 nacional de até 46×). | Trava de homogeneidade declarada e configurável (P90/P10 > 5×). Há gráfico e post explicando. Os indícios moderados estão no painel com a ressalva. | Aceitar o resultado como está (recomendado) ou ampliar a base (pendência 5) antes de buscar manchete por UF. |
 | 5 | opcional | 1, 5.6 | O módulo de itens de contratações PNCP (Lei 14.133) da API do Compras deu 504/timeout, mesmo com janela de 1 mês e um item. | Endpoint documentado em `docs/FONTES.md`; cliente pronto em `src/raiox/sources/pncp.py`; flag desligado. | Mais tarde: `complementary.pncp_itens.enabled: true` e `uv run raiox ingest complementares`. Ampliaria a cobertura de estados e municípios. |
 | 6 | opcional | 5.6 | O Banco de Preços em Saúde publica XLSX (não CSV), e as bases compiladas de 2023–2024 não têm nenhum dos 25 CATMATs: são quase só medicamentos e reagentes. | Download verificado (`/@@download/file` funciona com GET; HEAD dá 403). Módulo `bps.py` pronto e desligado. | Nada, salvo se surgir base aberta com OPME. |
@@ -47,6 +47,6 @@ Ficaram **moderados** e não devem virar afirmação em post:
 - **Ponte de importação do marca-passo:** o setor público paga 1,3× o CIF, mas compara agregados diferentes.
 
 ### Próximos passos sugeridos
-1. Criar o repositório `gorcxpg-opme/raio-x-opme`, fazer o `git push`, liberar escrita do `GITHUB_TOKEN` e acompanhar o 1º run do CI (pendências 1 e 3).
-2. Publicar o painel no Streamlit Community Cloud (`app/Home.py`) e confirmar a URL usada nos posts e no carrossel (pendência 2).
-3. Disparar o refresh mensal uma vez e começar o calendário de posts (`linkedin/posts/CALENDARIO.md`), com o lançamento na semana do deploy.
+1. ~~Criar o repositório, fazer o `git push`, liberar escrita do `GITHUB_TOKEN` e acompanhar o 1º run do CI (pendências 1 e 3).~~ Feito: repositório em `gorc-supply/raio-x-opme`, CI e refresh mensal verdes.
+2. ~~Publicar o painel no Streamlit Community Cloud (pendência 2).~~ Feito: `https://raio-x-opme.streamlit.app/`.
+3. ~~Disparar o refresh mensal uma vez~~ (já roda sozinho: 06/12/2026) e começar o calendário de posts (`linkedin/posts/CALENDARIO.md`), com o lançamento na semana do deploy.

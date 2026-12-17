@@ -83,3 +83,8 @@ Legenda: `[ ]` a fazer · `[~]` em andamento · `[x]` concluído · `[!] pendent
 - [x] Auditoria LGPD do histórico Git (todas as versões, inclusive bronze, gold e fixtures): nenhum CPF sem máscara; `data/bronze/` saiu do versionamento (`git rm --cached`) e o `refresh.yml` não faz mais commit dela
 - [x] Merge da atualização mensal do workflow (bronze fora do versionamento; gold e `linkedin/` locais) e gold regerada sem diferença
 - [x] Mapa SIGTAP × CATMAT validado pelo Gabriel (planilha `docs/validacao_sigtap.xlsx`, todas as decisões MANTER): `validado_por_gabriel: true`, `nota_validacao` por par, 6 achados de razão preço ÷ tabela forte; post 6 conferido; teste novo da trava de validação
+
+## Manutenção — 2026-12-14
+- [x] Links do usuário antigo `gorcxpg-opme` trocados por `gorc-supply` (`config/settings.yaml`, `README.md`, `README.pt-BR.md`); decisão em `docs/DECISOES.md`
+- [x] `PENDENCIAS.md`: pendências 1, 2 e 3 marcadas como resolvidas (repositório público, painel no ar, CI e refresh mensal verdes)
+- [x] `uv run pytest`, `ruff check` e `ruff format --check` passando

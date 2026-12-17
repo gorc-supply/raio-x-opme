@@ -6,7 +6,7 @@
 
 Read the data story: [What Brazil's public sector pays for implants](https://gorc-supply.github.io/stories/opme-prices.html)
 
-[![CI](https://github.com/gorcxpg-opme/raio-x-opme/actions/workflows/ci.yml/badge.svg)](https://github.com/gorcxpg-opme/raio-x-opme/actions/workflows/ci.yml)
+[![CI](https://github.com/gorc-supply/raio-x-opme/actions/workflows/ci.yml/badge.svg)](https://github.com/gorc-supply/raio-x-opme/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0B5D7A.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-0B5D7A.svg)](https://www.python.org/)
 [![Open data](https://img.shields.io/badge/data-public-C2410C.svg)](docs/FONTES.md)
@@ -89,7 +89,7 @@ monthly refresh via GitHub Actions.
 Requires [uv](https://docs.astral.sh/uv/) and git. Works on Windows, Linux and macOS.
 
 ```bash
-git clone https://github.com/gorcxpg-opme/raio-x-opme.git
+git clone https://github.com/gorc-supply/raio-x-opme.git
 cd raio-x-opme
 uv sync
 uv run raiox all            # collects and processes everything (~5 min); without internet: uv run raiox all --offline

@@ -4,7 +4,7 @@
 
 **Quanto o setor público brasileiro paga por stents, próteses e implantes — e quanto disso depende de importação.**
 
-[![CI](https://github.com/gorcxpg-opme/raio-x-opme/actions/workflows/ci.yml/badge.svg)](https://github.com/gorcxpg-opme/raio-x-opme/actions/workflows/ci.yml)
+[![CI](https://github.com/gorc-supply/raio-x-opme/actions/workflows/ci.yml/badge.svg)](https://github.com/gorc-supply/raio-x-opme/actions/workflows/ci.yml)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0B5D7A.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-0B5D7A.svg)](https://www.python.org/)
 [![Dados abertos](https://img.shields.io/badge/dados-p%C3%BAblicos-C2410C.svg)](docs/FONTES.md)
@@ -87,7 +87,7 @@ mensal automática via GitHub Actions.
 Requer [uv](https://docs.astral.sh/uv/) e git. Funciona em Windows, Linux e macOS.
 
 ```bash
-git clone https://github.com/gorcxpg-opme/raio-x-opme.git
+git clone https://github.com/gorc-supply/raio-x-opme.git
 cd raio-x-opme
 uv sync
 uv run raiox all            # coleta e processa tudo (~5 min); sem internet: uv run raiox all --offline
