@@ -38,4 +38,4 @@ uv run streamlit run app/Home.py
 
 ## Fluxo de trabalho
 - Atualize `PROGRESS.md` ao terminar cada tarefa; bloqueios vão para `PENDENCIAS.md`; decisões para `docs/DECISOES.md`.
-- Commits em Conventional Commits em português. Nunca `git push` nem `--force`.
+- Commits em Conventional Commits em português. Nunca `git push` na `main` nem `--force`. O trabalho vai numa branch própria: pode subir só essa branch e abrir Pull Request para o Gabriel revisar. O merge é do Gabriel.

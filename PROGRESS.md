@@ -88,3 +88,7 @@ Legenda: `[ ]` a fazer · `[~]` em andamento · `[x]` concluído · `[!] pendent
 - [x] Links do usuário antigo `gorcxpg-opme` trocados por `gorc-supply` (`config/settings.yaml`, `README.md`, `README.pt-BR.md`); decisão em `docs/DECISOES.md`
 - [x] `PENDENCIAS.md`: pendências 1, 2 e 3 marcadas como resolvidas (repositório público, painel no ar, CI e refresh mensal verdes)
 - [x] `uv run pytest`, `ruff check` e `ruff format --check` passando
+
+## Agentes — 2026-12-17
+- [x] `AGENTS.md` criado (Codex e outros agentes seguem o `CLAUDE.md`)
+- [x] Regra de push ajustada por decisão do Gabriel: só a branch do agente, com PR; `main` e `--force` continuam proibidos (ver `docs/DECISOES.md`)
